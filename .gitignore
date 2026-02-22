@@ -1,0 +1,25 @@
+# Executables
+*.exe
+*.out
+*.o
+*.obj
+
+# Database files
+*.db
+
+# Build directories
+build/
+dist/
+*.dll
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
